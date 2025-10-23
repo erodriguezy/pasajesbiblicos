@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Rally de Valores - Etapa 2</title>
+  <link rel="stylesheet" href="valores.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Rally de Valores ✨</h1>
+
+    <!-- Etapa 1: palabra clave -->
+    <section id="stage1">
+      <h2>Ingresa la palabra encontrada</h2>
+      <input type="text" id="clave" 
+             placeholder="Escribe la palabra"
+             autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+      <button id="checkClave">Verificar</button>
+      <p id="claveMsg"></p>
+    </section>
+
+    <!-- Etapa 2: pasajes (solo citas) -->
+    <section id="stage2" class="hidden">
+      <h2>Escribe el valor de cada cita bíblica</h2>
+      <div id="pasajes"></div>
+      <p id="valoresMsg" class="muted">A medida que acierten, se desbloqueará la siguiente etapa.</p>
+    </section>
+
+    <!-- Etapa 3: reflexión -->
+    <section id="stage3" class="hidden">
+      <h2>Reflexiona y redacta</h2>
+      <p>
+        Toma en cuenta los valores encontrados y analiza cómo sería el mundo
+        si todos aplicáramos estos valores. Redacta <strong>mínimo 200 palabras</strong>.
+      </p>
+      <textarea id="reflexion" rows="10" placeholder="Escribe tu texto aquí..."
+                autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+      <p id="contador">Palabras: 0</p>
+      <button id="enviar" disabled>Enviar</button>
+    </section>
+
+    <!-- Etapa 4: frase final + texto del grupo -->
+    <section id="stage4" class="hidden">
+      <h2>Felicidades completaron el Rally!! Frase ganadora 🎉</h2>
+      <p id="fraseFinal" class="frase"></p>
+
+      <h3>Texto del grupo</h3>
+      <div id="textoGrupo" class="texto-grupo"></div>
+    </section>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="valores.js"></script>
+</body>
+</html>
