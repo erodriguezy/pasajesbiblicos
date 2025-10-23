@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Rally de Valores - Etapa 2</title>
+  <title>Rally de Valores - Etapa 3</title>
   <link rel="stylesheet" href="valores.css">
 </head>
 <body>
@@ -10,14 +10,26 @@
     <h1>Rally de Valores ✨</h1>
 
     <!-- Etapa 1: palabra clave -->
-    <section id="stage1">
-      <h2>Ingresa la palabra encontrada</h2>
-      <input type="text" id="clave" 
-             placeholder="Escribe la palabra"
-             autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
-      <button id="checkClave">Verificar</button>
-      <p id="claveMsg"></p>
-    </section>
+   <section id="stage1">
+        <h2>Descifra e ingresa la palabra encontrada</h2>
+
+        <!-- 🧭 Pista Atbash visible arriba del input -->
+        <div class="cipher-hint" aria-label="Pista del cifrado Atbash">
+            <strong>Pista para descifrar:</strong>
+            <div class="rows">
+            <code>A ↔ Z, B ↔ Y, C ↔ X, D ↔ W, E ↔ V, F ↔ U, G ↔ T</code>
+            <code>H ↔ S, I ↔ R, J ↔ Q, K ↔ P, L ↔ O, M ↔ N</code>
+            <code>N ↔ M, O ↔ L, P ↔ K, Q ↔ J, R ↔ I, S ↔ H</code>
+            <code>T ↔ G, U ↔ F, V ↔ E, W ↔ D, X ↔ C, Y ↔ B, Z ↔ A</code>
+            </div>
+        </div>
+
+  <input type="text" id="clave"
+         placeholder="Escribe la palabra"
+         autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+  <button id="checkClave">Verificar</button>
+  <p id="claveMsg"></p>
+</section>
 
     <!-- Etapa 2: pasajes (solo citas) -->
     <section id="stage2" class="hidden">

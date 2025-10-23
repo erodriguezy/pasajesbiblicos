@@ -87,3 +87,33 @@ button:disabled { background: #94a3b8; cursor: not-allowed; }
   background: #fcfcfd;
 }
 .texto-grupo p { margin: 6px 0; line-height: 1.55; }
+
+/* Pista de cifrado (Atbash) encima del input de la palabra */
+.cipher-hint{
+  background:#0f172a;
+  border:1px solid #1f2937;
+  border-radius:12px;
+  padding:10px 12px;
+  margin:8px 0 12px;
+  color:#e5e7eb;
+}
+.cipher-hint strong{
+  display:block;
+  margin-bottom:6px;
+  color:#93c5fd;
+}
+.cipher-hint .rows{
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Courier New", monospace;
+  font-size:14px;
+  line-height:1.3;
+  word-break: keep-all;
+  white-space: nowrap;
+}
+@media (max-width:560px){
+  .cipher-hint .rows{
+    white-space: normal;  /* permite salto en pantallas pequeñas */
+  }
+}
